@@ -39,7 +39,6 @@ crowd_management_poc/
 │   └── *.pt/.pth              # AI model files
 ├── static/
 │   ├── videos/                # Input videos
-
 │   ├── uploads/               # Uploaded videos
 │   └── results/               # Processing results
 ├── templates/
